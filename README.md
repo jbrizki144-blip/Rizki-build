@@ -1,2 +1,0 @@
-# Rizki-build
-Ok
